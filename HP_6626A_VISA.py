@@ -1,7 +1,7 @@
 import math
 import pyvisa
 
-from PowerSupply import PowerSupply, psu_mode 
+from src.InstClasses.PowerSupply import PowerSupply, psu_mode 
 from Instrument import *
 
 
